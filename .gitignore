@@ -1,0 +1,27 @@
+.env# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Hasil build / binary Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+bin/
+dist/
+
+# Hot-reload (misal pakai Air)
+tmp/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+
+# File sistem OS
+.DS_Store
+Thumbs.db
